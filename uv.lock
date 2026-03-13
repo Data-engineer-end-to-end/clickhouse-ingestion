@@ -1057,11 +1057,17 @@ name = "ingestion"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "clickhouse-connect" },
+    { name = "clickhouse-driver" },
     { name = "dlt", extra = ["clickhouse", "workspace"] },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "dlt", extras = ["clickhouse", "workspace"], specifier = ">=1.23.0" }]
+requires-dist = [
+    { name = "clickhouse-connect", specifier = ">=0.14.0" },
+    { name = "clickhouse-driver", specifier = ">=0.2.10" },
+    { name = "dlt", extras = ["clickhouse", "workspace"], specifier = ">=1.23.0" },
+]
 
 [[package]]
 name = "isodate"

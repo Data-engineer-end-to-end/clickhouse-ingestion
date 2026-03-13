@@ -5,5 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "clickhouse-connect>=0.14.0",
+    "clickhouse-driver>=0.2.10",
     "dlt[clickhouse,workspace]>=1.23.0",
 ]
